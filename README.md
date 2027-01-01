@@ -75,7 +75,7 @@
         <img src="./assets/apple-touch-icon.png" width="85" alt="CatchYourTicket Logo"/>
       </a>
       <h3>CatchYourTicket</h3>
-     <p>Ticket booking platform with secure access and WhatsApp integration.</p>
+     <p>Buy and sell spare tickets with WhatsApp connectivity.</p>
       <a href="https://catchyourticket.in/">
         <img src="https://img.shields.io/badge/Visit_Project-EA285C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CatchYourTicket"/>
       </a>
