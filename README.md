@@ -82,33 +82,60 @@ Building practical digital products with technology.
 
 <br/>
 
+
 <div align="center">
 
 ## PROJECTS
 
+<table border="0">
+<tr>
+<td align="center" width="50%" bgcolor="#F5F7F6">
+
+<br/>
+
 <a href="https://catchyourticket.in/">
-<img src="./assets/apple-touch-icon.png" width="75" alt="CatchYourTicket"/>
+<img src="./assets/apple-touch-icon.png" width="85" alt="CatchYourTicket"/>
 </a>
 
-**CatchYourTicket**
+### CatchYourTicket
 
 Production web application with secure access and WhatsApp integrations.
 
 <br/>
 
-<a href="https://www.kisankhata.co.in/">
-<img src="./assets/logo.png" width="75" alt="Kisan Khata"/>
+<a href="https://catchyourticket.in/">
+<img src="https://img.shields.io/badge/Visit_Project-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-**Kisan Khata**
+<br/><br/>
 
-Digital farming ledger for managing agricultural records.
-
-</div>
+</td>
+<td align="center" width="50%" bgcolor="#F5F7F6">
 
 <br/>
 
-<div align="center">
+<a href="https://www.kisankhata.co.in/">
+<img src="./assets/logo.png" width="85" alt="Kisan Khata"/>
+</a>
+
+### Kisan Khata
+
+Digital farming ledger for managing agricultural records.
+
+<br/>
+
+<a href="https://www.kisankhata.co.in/">
+<img src="https://img.shields.io/badge/Visit_Project-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
 
 ## LET'S CONNECT
 
