@@ -15,11 +15,53 @@ I build and ship digital products that solve real-world problems.
 
 <br/><br/>
 
-## TECH STACK
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs&perline=5" height="110" />
+<div align="center">
+
+<h2>TECHNOLOGIES I WORK WITH</h2>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react" height="105" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=js" height="85" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs" height="115" />
 
 <br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python" height="80" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" height="110" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs" height="90" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=tailwind" height="85" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb" height="105" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=firebase" height="80" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=postgres" height="95" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=supabase" height="85" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" height="105" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=aws" height="80" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=figma" height="95" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" height="85" />
+
+</div>
+
 
 ## PROJECTS
 
