@@ -75,7 +75,7 @@
         <img src="./assets/apple-touch-icon.png" width="85" alt="CatchYourTicket Logo"/>
       </a>
       <h3>CatchYourTicket</h3>
-     <p>Buy and sell spare tickets with WhatsApp connectivity.</p>
+     <p>Post spare tickets and connect with interested buyers<br/>directly through WhatsApp.</p>
       <a href="https://catchyourticket.in/">
         <img src="https://img.shields.io/badge/Visit_Project-EA285C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CatchYourTicket"/>
       </a>
@@ -86,7 +86,7 @@
     <img src="./assets/logo.png" width="85" alt="Kisan Khata Logo"/>
   </a>
   <h3>Kisan Khata</h3>
-  <p>Digital farming ledger for managing agricultural records.</p>
+  <p>Track farm expenses,&nbsp;labour, crops&nbsp;and profits digitally.</p>
   <a href="https://www.kisankhata.co.in/">
     <img src="https://img.shields.io/badge/Visit_Project-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Kisan Khata"/>
   </a>
