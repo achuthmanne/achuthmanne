@@ -1,118 +1,56 @@
-
 <h1 align="center">Manne Achuth</h1>
 
-<h3 align="center">Full Stack Developer</h3>
+<h3 align="center">Full Stack Developer | Computer Science Student</h3>
 
 <p align="center">
-  Building digital products that solve real-world problems.
+  <a href="https://myportfolio-xi-topaz-90.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/manne-achuth-629394332/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
+---
+
+## About Me
+
+I'm a Computer Science student and Full Stack Developer who enjoys building practical digital products and solving real-world problems through technology.
+
+I work across frontend and backend development, turning ideas into functional, user-focused applications. I believe in continuous learning, writing clean code, and building products that create meaningful impact.
+
+---
+
+## Tech Stack
+
 <p align="center">
-  <a href="https://linkedin.com/in/manne-achuth-629394332/">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/achuthmanne">GitHub</a>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs&perline=5" />
+</p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| **CatchYourTicket** | A production web application with role-based access, database-backed workflows and WhatsApp integrations. | Supabase · PostgreSQL |
+| **Kisan Khata** | A digital farming ledger helping farmers manage agricultural expenses, labour, crops, sales and farm records. | React Native · Expo · Firebase |
+
+<p align="center">
+  <a href="https://catchyourticket.in/">CatchYourTicket</a>
   &nbsp; · &nbsp;
   <a href="https://www.kisankhata.co.in/">Kisan Khata</a>
 </p>
 
 ---
 
-<h2 align="center">About Me</h2>
+## Connect
 
 <p align="center">
-  I'm a Computer Science student and Full Stack Developer
-  passionate about building practical and impactful digital products.
-  I enjoy developing applications across the frontend and backend,
-  exploring new technologies, and turning ideas into working solutions.
-  I believe in continuous learning, clean code, and creating technology
-  that makes a difference.
-</p>
-
----
-
-<h2 align="center">Tech Stack</h2>
-
-<h3 align="center">Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&perline=6" />
-</p>
-
-<h3 align="center">Frontend</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=6" />
-</p>
-
-<h3 align="center">Backend & Databases</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase,supabase&perline=7" />
-</p>
-
-<h3 align="center">Tools & Platforms</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws,vercel&perline=6" />
-</p>
-
----
-
-<h2 align="center">Featured Projects</h2>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<img src="./assets/logo.png" width="100" alt="Kisan Khata Logo" />
-
-<h3>Kisan Khata</h3>
-
-<p>
-A digital farming ledger helping farmers
-manage agricultural expenses, labour,
-crops, sales and farm records.
-</p>
-
-<p><strong>React Native · Expo · Firebase</strong></p>
-
-<a href="https://www.kisankhata.co.in/">Visit Website</a>
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-<img src="./assets/apple-touch-icon.png" width="100" alt="CatchYourTicket Logo" />
-
-<h3>CatchYourTicket</h3>
-
-<p>
-A production web application featuring
-secure role-based access, database-backed
-workflows and WhatsApp integrations.
-</p>
-
-<p><strong>Supabase · PostgreSQL · RBAC</strong></p>
-
-<a href="https://catchyourticket.in/">Visit Website</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">Connect With Me</h2>
-
-<p align="center">
-  <a href="https://linkedin.com/in/manne-achuth-629394332/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
   <a href="https://github.com/achuthmanne">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <sub>Always learning. Always building.</sub>
+  <a href="https://linkedin.com/in/manne-achuth-629394332/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
