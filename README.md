@@ -1,56 +1,51 @@
-<h1 align="center">Manne Achuth</h1>
 
-<h3 align="center">Full Stack Developer | Computer Science Student</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://myportfolio-xi-topaz-90.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/manne-achuth-629394332/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+# Manne Achuth
 
----
+### Full Stack Developer
 
-## About Me
+I build and ship digital products that solve real-world problems.
 
-I'm a Computer Science student and Full Stack Developer who enjoys building practical digital products and solving real-world problems through technology.
+<br/>
 
-I work across frontend and backend development, turning ideas into functional, user-focused applications. I believe in continuous learning, writing clean code, and building products that create meaningful impact.
+<a href="https://myportfolio-xi-topaz-90.vercel.app/">
+  <img src="https://img.shields.io/badge/MY_PORTFOLIO-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
----
+<br/><br/>
 
-## Tech Stack
+## TECH STACK
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs&perline=5" />
-</p>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs&perline=5" height="110" />
 
----
+<br/><br/>
 
-## Featured Projects
+## PROJECTS
 
-| Project | Description | Technologies |
-|---|---|---|
-| **CatchYourTicket** | A production web application with role-based access, database-backed workflows and WhatsApp integrations. | Supabase · PostgreSQL |
-| **Kisan Khata** | A digital farming ledger helping farmers manage agricultural expenses, labour, crops, sales and farm records. | React Native · Expo · Firebase |
+<table border="0">
+<tr>
+<td align="center" width="50%">
+<a href="https://catchyourticket.in/">
+<img src="./assets/apple-touch-icon.png" width="100" alt="CatchYourTicket"/>
+</a>
+<h3>CatchYourTicket</h3>
+<p>Production web application with secure access and WhatsApp integrations.</p>
+</td>
+<td align="center" width="50%">
+<a href="https://www.kisankhata.co.in/">
+<img src="./assets/logo.png" width="100" alt="Kisan Khata"/>
+</a>
+<h3>Kisan Khata</h3>
+<p>Digital farming ledger built to simplify agricultural record management.</p>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://catchyourticket.in/">CatchYourTicket</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.kisankhata.co.in/">Kisan Khata</a>
-</p>
+<br/>
 
----
+<a href="https://github.com/achuthmanne">GitHub</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://linkedin.com/in/manne-achuth-629394332/">LinkedIn</a>
 
-## Connect
-
-<p align="center">
-  <a href="https://github.com/achuthmanne">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/manne-achuth-629394332/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+</div>
